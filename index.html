@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>First Store - Your First Revenue-Generating Platform</title>
+  <meta name="description" content="Welcome to your first automated, Netlify-hosted storefront with seamless content management.">
+  <link rel="icon" href="/static/favicon.ico">
+  
+  <!-- Netlify CMS -->
+  <script src="https://unpkg.com/netlify-cms@^2.10.3/dist/netlify-cms.js"></script>
+  <link rel="stylesheet" href="https://unpkg.com/netlify-cms@^2.10.3/dist/netlify-cms.css">
+  
+  <!-- Netlify Identity (for GitHub auth) -->
+  <script src="https://unpkg.com/netlify-identity@^1.0.0/dist/netlify-identity.js"></script>
+  
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, sans-serif;
+      line-height: 1.6;
+      color: #333;
+    }
+    
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 2rem;
+    }
+    
+    header {
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      color: white;
+      padding: 4rem 2rem;
+      text-align: center;
+    }
+    
+    header h1 {
+      font-size: 3rem;
+      margin-bottom: 1rem;
+    }
+    
+    header p {
+      font-size: 1.25rem;
+      opacity: 0.9;
+    }
+    
+    .hero {
+      padding: 4rem 0;
+      background: #f5f5f5;
+    }
+    
+    .hero h2 {
+      font-size: 2.5rem;
+      margin-bottom: 1rem;
+    }
+    
+    .features {
+      padding: 4rem 0;
+    }
+    
+    .features h2 {
+      font-size: 2.5rem;
+      text-align: center;
+      margin-bottom: 3rem;
+    }
+    
+    .feature-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 2rem;
+    }
+    
+    .feature-card {
+      background: white;
+      padding: 2rem;
+      border-radius: 8px;
+      box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+      transition: transform 0.3s ease;
+    }
+    
+    .feature-card:hover {
+      transform: translateY(-4px);
+    }
+    
+    .feature-card h3 {
+      font-size: 1.5rem;
+      margin-bottom: 1rem;
+    }
+    
+    .cta {
+      text-align: center;
+      padding: 4rem 0;
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      color: white;
+    }
+    
+    .cta h2 {
+      font-size: 2.5rem;
+      margin-bottom: 1rem;
+    }
+    
+    .btn {
+      display: inline-block;
+      background: white;
+      color: #667eea;
+      padding: 1rem 2rem;
+      border-radius: 50px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    
+    .btn:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+    }
+    
+    footer {
+      background: #333;
+      color: white;
+      padding: 2rem 0;
+      text-align: center;
+    }
+    
+    footer a {
+      color: white;
+      text-decoration: none;
+    }
+  </style>
+</head>
+<body>
+  
+  <header>
+    <div class="container">
+      <h1>Welcome to Your First Store</h1>
+      <p>Your automated, Netlify-hosted platform ready for revenue generation.</p>
+    </div>
+  </header>
+  
+  <section class="hero">
+    <div class="container">
+      <h2>Automated Content Management</h2>
+      <p style="font-size: 1.1rem; margin-bottom: 2rem;">
+        Built with Netlify CMS and GitHub Actions for seamless, hands-free updates.
+      </p>
+    </div>
+  </section>
+  
+  <section class="features">
+    <div class="container">
+      <h2>What Makes This Special</h2>
+      
+      <div class="feature-grid">
+        <article class="feature-card">
+          <h3>🚀 Fully Automated</h3>
+          <p>Every content update automatically deploys to production. No manual intervention required.</p>
+        </article>
+        
+        <article class="feature-card">
+          <h3>🔧 Easy Management</h3>
+          <p>Edit content directly from your browser. Netlify CMS handles the rest.</p>
+        </article>
+        
+        <article class="feature-card">
+          <h3>💰 Revenue Ready</h3>
+          <p>Perfect foundation for your first monetized platform or storefront.</p>
+        </article>
+        
+        <article class="feature-card">
+          <h3>📱 Mobile Optimized</h3>
+          <p>Responsive design that looks great on any device or screen size.</p>
+        </article>
+        
+        <article class="feature-card">
+          <h3>🔒 Secure by Default</h3>
+          <p>Built-in security headers and best practices for production environments.</p>
+        </article>
+        
+        <article class="feature-card">
+          <h3>🎨 Customizable</h3>
+          <p>Easily adapt the design and content to match your brand identity.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+  
+  <section class="cta">
+    <div class="container">
+      <h2>Ready to Start Earning?</h2>
+      <p style="font-size: 1.25rem; margin-bottom: 2rem;">
+        Your infrastructure is ready. Now it's time to add your first product or service.
+      </p>
+      <a href="/admin" class="btn">Go to Admin Panel</a>
+    </div>
+  </section>
+  
+  <footer>
+    <div class="container">
+      <p>&copy; 2026 First Store. All rights reserved.</p>
+      <p style="margin-top: 0.5rem; font-size: 0.875rem;">
+        Built with <a href="https://www.netlify.com">Netlify</a> and 
+        <a href="https://www.netlifycms.org">Netlify CMS</a>.
+      </p>
+    </div>
+  </footer>
+  
+  <!-- Netlify CMS Initialization -->
+  <script id="netlify-cms-init">
+    window.addEventListener('load', () => {
+      NetlifyCms.init({
+        configName: 'config.yml',
+        repoPath: '.',
+        branch: 'main'
+      });
+    });
+  </script>
+  
+</body>
+</html>

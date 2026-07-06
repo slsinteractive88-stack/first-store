@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin - First Store</title>
+  <meta name="description" content="Netlify CMS Admin Panel for First Store">
+  
+  <!-- Netlify Identity (for GitHub auth) -->
+  <script src="https://unpkg.com/netlify-identity@^1.0.0/dist/netlify-identity.js"></script>
+  
+  <!-- Netlify CMS -->
+  <script src="https://unpkg.com/netlify-cms@^2.10.3/dist/netlify-cms.js"></script>
+  <link rel="stylesheet" href="https://unpkg.com/netlify-cms@^2.10.3/dist/netlify-cms.css">
+  
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, sans-serif;
+      line-height: 1.6;
+      color: #333;
+    }
+    
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 2rem;
+    }
+    
+    header {
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      color: white;
+      padding: 3rem 2rem;
+      text-align: center;
+    }
+    
+    header h1 {
+      font-size: 2.5rem;
+      margin-bottom: 0.5rem;
+    }
+    
+    header p {
+      font-size: 1.25rem;
+      opacity: 0.9;
+    }
+    
+    .admin-panel {
+      padding: 3rem 0;
+      background: #f5f5f5;
+    }
+    
+    .admin-panel h2 {
+      font-size: 2rem;
+      margin-bottom: 1.5rem;
+    }
+    
+    .admin-panel p {
+      font-size: 1.1rem;
+      margin-bottom: 2rem;
+    }
+    
+    .admin-panel a {
+      display: inline-block;
+      background: #667eea;
+      color: white;
+      padding: 1rem 2rem;
+      border-radius: 50px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    
+    .admin-panel a:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+    }
+    
+    .admin-panel a:active {
+      transform: translateY(0);
+    }
+    
+    footer {
+      background: #333;
+      color: white;
+      padding: 2rem 0;
+      text-align: center;
+    }
+    
+    footer a {
+      color: white;
+      text-decoration: none;
+    }
+  </style>
+</head>
+<body>
+  
+  <header>
+    <div class="container">
+      <h1>Admin Panel</h1>
+      <p>Welcome to the Netlify CMS Admin Interface for First Store.</p>
+    </div>
+  </header>
+  
+  <section class="admin-panel">
+    <div class="container">
+      <h2>Content Management</h2>
+      <p style="font-size: 1.1rem; margin-bottom: 2rem;">
+        Use this panel to edit and manage your store's content. Changes will automatically deploy via GitHub Actions.
+      </p>
+      
+      <a href="/admin.html">Go to Frontend</a>
+    </div>
+  </section>
+  
+  <!-- Netlify CMS Initialization -->
+  <script id="netlify-cms-init">
+    window.addEventListener('load', () => {
+      NetlifyCms.init({
+        configName: 'config.yml',
+        repoPath: '.',
+        branch: 'main'
+      });
+    });
+  </script>
+  
+</body>
+</html>

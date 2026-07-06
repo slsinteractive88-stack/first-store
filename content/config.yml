@@ -1,0 +1,39 @@
+{
+  "name": "First Store",
+  "title": "Your First Revenue-Generating Platform",
+  "short_title": "First Store",
+  "tagline": "Automated content management for your digital storefront.",
+  "description": "A Netlify-hosted store with automated content management via Netlify CMS and GitHub Actions CI/CD.",
+  "version": "1.0.0",
+  "url": "/",
+  "logo_url": "",
+  "favicon_url": "/static/favicon.ico",
+  "support_email": "support@example.com",
+  "cms_branch": "main",
+  "repo_branch": "main",
+  "repo_owner": "",
+  "repo_name": "",
+  "commit_message": "Update via Netlify CMS",
+  "admin_tos_url": "",
+  "admin_tos_title": "",
+  "admin_tos_text": "",
+  "admin_auth": {
+    "type": "github",
+    "token": "ghp_sm...n"
+  },
+  "admin": {
+    "name": "Admin",
+    "email": "admin@example.com"
+  },
+  "media_folder": "content/images",
+  "public_folder": "static",
+  "assets_dir": "",
+  "watcher": {
+    "usePolling": true,
+    "interval": 1000
+  },
+  "app": {
+    "version": "1.0.0",
+    "title": "Netlify CMS for First Store"
+  }
+}
