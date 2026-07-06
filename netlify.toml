@@ -1,5 +1,3 @@
-# Netlify Configuration for First Store
-
 [build]
   command = "npm run build"
   publish = "dist"
@@ -11,16 +9,3 @@
   from = "/admin"
   to = "/admin.html"
   status = 302
-
-[[headers]]
-  for = "/*"
-  values = { 
-    "X-Frame-Options" = "SAMEORIGIN",
-    "X-XSS-Protection" = "1; mode=block",
-    "X-Content-Type-Options" = "nosniff"
-  }
-
-[buildSettings]
-  compress = true
-  distribute = false
-  functionsDir = "functions"
