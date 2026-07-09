@@ -5,7 +5,7 @@
   "author": "Hermes Agent <admin@example.com>",
   "license": "MIT",
   "scripts": {
-    "build": "echo 'Build complete - ready for Netlify deployment'",
+    "build": "mkdir -p dist && cp -r .netlify dist/ && cp -r content dist/ && cp index.html dist/ && cp admin.html dist/",
     "dev": "echo 'Development mode - run with netlify dev in production'",
     "start": "echo 'Start server - use Netlify CLI for production deployment'"
   },
